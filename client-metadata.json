@@ -1,5 +1,5 @@
 {
-  "client_id": "https://raw.githubusercontent.com/aherragragui-glitch/h01-oauth-client/main/client-metadata.json",
+  "client_id": "https://aherragragui-glitch.github.io/h01-oauth-client/client-metadata.json",
   "client_name": "H01 AUTH research client",
   "redirect_uris": [
     "http://localhost:8765/callback"
